@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ayesha Rubab
 
-<!--
-**Ayesha-rubab-08/Ayesha-rubab-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Automation Developer based in Faisalabad, Pakistan. I build n8n workflows, Python tools and WordPress sites, and I'm open to remote work.
 
-Here are some ideas to get you started:
+## What I work with
+- **Automation:** n8n, webhooks, Google Sheets, Gmail, error handling
+- **AI:** Gemini, AI agents, FAQ-based replies (RAG)
+- **Python:** GitHub API, PostgreSQL, pytest
+- **WordPress:** custom sites, SEO, content automation
+- **Tools:** Docker, Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [ai-support-assistant](https://github.com/Ayesha-rubab-08/ai-support-assistant): n8n + Gemini workflow that classifies support messages and drafts replies from an FAQ
+- [github-issues-python](https://github.com/Ayesha-rubab-08/github-issues-python): Python tool that fetches GitHub issues and saves them to PostgreSQL, with pytest tests
+- [support-agent-n8n](https://github.com/Ayesha-rubab-08/support-agent-n8n): n8n AI agent with tool use, output parser and prompt injection tests
+- [n8n-ai-wordpress-publisher](https://github.com/Ayesha-rubab-08/n8n-ai-wordpress-publisher): n8n + Gemini content automation for WordPress
+
+## Contact
+- Portfolio: https://ayesha-rubab-08.github.io/my-portfolio/
+- LinkedIn: https://www.linkedin.com/in/ayesha-rubab-902911306
